@@ -6,3 +6,4 @@
 ### There are some special "artifacts" which have to be considered
 
 - the `biopython` package can not be installed with poetry and pip one has to use `conda install biopython`
+- same goes for the `notebook` package, also needs `conda install notebook`
