@@ -7,4 +7,4 @@
 
 - the `biopython` package can not be installed with poetry and pip one has to use `conda install biopython`
 - When interested in running `mkdocs`:
-   *  same goes for the `notebook` package, also needs `conda install notebook`
+   *  here we need to do `poetry update`and install notebook as version 6 with `pip install notebook==6`
