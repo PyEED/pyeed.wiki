@@ -10,3 +10,7 @@ Niklas Containers:
 Alinas Container: 
 
 - neo4j-alina-playground 7430:7474 7631:7687
+
+Tim Containers:
+
+- pyeed-neo4j-tim-new 7429:7474 7632:7687
