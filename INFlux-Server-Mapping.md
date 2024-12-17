@@ -1,6 +1,7 @@
 Tools:
 - ClustalO 5001:5001
 - Blast 6001:6001
+- Foldseek 7001:7001
 
 Niklas Containers:
 
