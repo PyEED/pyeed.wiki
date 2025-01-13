@@ -9,6 +9,7 @@ Niklas Containers:
 - neo4j-niklas-playground 7687:7687 7474:7474
 - neo4j-niklas-tem 7687:8123 7474:8124
 - neo4j-niklas-tem-secret 7687:9123 7474:9124
+- neo4j-niklas-just-tems 7687:1123 7474:1124
 
 Alinas Container: 
 
